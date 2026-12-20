@@ -6,11 +6,11 @@
     "name": "Offhand",
     "url": "https://offhandapp.com"
   },
-  "version": "0.1.4",
+  "version": "0.1.5",
   "homepage": "https://offhandapp.com/docs",
   "repository": "https://github.com/offhandapp/offhand-plugin",
   "license": "MIT",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://offhandapp.com/docs",
   "supportUrl": "https://offhandapp.com/support",
   "privacyPolicyUrl": "https://offhandapp.com/privacy",
